@@ -1,0 +1,13 @@
+streamlit
+pandas
+numpy
+scikit-learn
+matplotlib
+plotly
+PyMuPDF
+nltk
+spacy
+wordcloud
+joblib
+python-dotenv
+groq
